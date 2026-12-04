@@ -10,12 +10,13 @@ A Commodore 64 game written in C with [cc65](https://cc65.github.io/), starring 
 
 ## Webinar slides and recordings
 
-Follow the build from a clean development machine to Tank’s first room. Each session includes the slides used on stream, with commands and Claude prompts you can copy.
+Follow the build from a clean development machine to a playable castle with Commodore 64 sound. Each session includes the slides used on stream, with commands and Claude prompts you can copy.
 
 | Session | Slide deck | Recording |
 | --- | --- | --- |
 | Day 1 · Set up Claude Code, Git, cc65 and VICE, then build and test a one-pickup C64 game | [Day 1 slides](docs/Day-1-C64-live-deck.html) | [Watch Day 1](https://www.youtube.com/watch?v=lFDokWm9i78) |
 | Day 2 · Compare two room sketches in Claude Design, hand a layout to Claude Code and test it in VICE | [Day 2 slides](docs/Day-2-C64-live-deck.html) | [Watch Day 2](https://www.youtube.com/watch?v=2bf6DfAC61s) |
+| Day 3 · Play the castle gate puzzle in VICE and give Tank’s chase and Chip’s rescue their own SID sounds | [Day 3 slides](docs/Day-3-C64-live-deck.html) | [Watch Day 3](https://www.youtube.com/watch?v=XQ6gH97bgtQ) |
 
 To present a deck, open its slide link on GitHub, select **Download raw file**, then open the downloaded HTML in your browser. The slides and artwork work offline. Use the left and right arrow keys to move between slides.
 
